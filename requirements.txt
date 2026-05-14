@@ -1,0 +1,7 @@
+requests
+langchain-gigachat
+langchain-core
+apscheduler
+pydantic
+pyTelegramBotAPI
+python-dotenv
